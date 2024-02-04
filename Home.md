@@ -1,0 +1,1 @@
+Welcome to the Quick Chat documentation! It's under construction at the moment :(
