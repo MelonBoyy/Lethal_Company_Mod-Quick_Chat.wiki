@@ -8,11 +8,6 @@ Runs _**before**_ the MainMenu is registered. <br>
 Runs _**after**_ the MainMenu is registered. <br>
 `OnMainMenuPostRegister`
 
-## On Ready
-
-Runs once the registered RadialMenus are fully created. <br>
-`OnReady`
-
 ## On Pre & Post Exit
 
 Runs _**before**_ the RadialMenus are destroyed. <br>
@@ -20,6 +15,11 @@ Runs _**before**_ the RadialMenus are destroyed. <br>
 
 Runs _**after**_ the RadialMenus are destroyed. <br>
 `OnPostExit`
+
+## On Ready
+
+Runs once the registered RadialMenus are fully created. <br>
+`OnReady`
 
 # RadialMenuInput
 
