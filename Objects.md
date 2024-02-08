@@ -54,3 +54,30 @@
 **Parameters:**
 * `RadialButton button` - The RadialButton to insert.
 * `int i` - The index to insert the RadialButton at.
+
+### `void UpdateRadialButtons(List<RadialButton> radialButtons)` <br>
+**Description:** Updates the `radialButtons` list, replacing all of them with a new list of RadialButtons, setting them up, and splitting them in a circular pattern. <br>
+**Parameters:**
+* `List<RadialButton> radialButtons` - The new list of RadialButtons to replace the old ones.
+
+### `void UpdateRadialButtons()`
+**Description:** Updates the `radialButtons` list, setting all of them up and evenly splitting them in a circular pattern.
+
+### `void RemoveRadialButton(int i)`
+**Description:** Removes a RadialButton from this menu at the index `i`. <br>
+**Parameters:**
+* `int i` - Index to remove.
+
+## Constructors
+
+### `RadialMenu(bool autoRegister = true)`
+**Description:** Creates a blank RadialMenu. Recommended use of an initializer {} <br>
+**Parameters:**
+* `bool autoRegister` - If the RadialMenu should be automatically registered on construction.
+
+### `RadialMenu(string name, bool autoRegister = true)`
+**Description:** Creates a blank RadialMenu with a name. Recommended use of an initializer {} <br>
+**Parameters:**
+* `string name` - Name of the RadialMenu.
+* `bool autoRegister` - If the RadialMenu should be automatically registered on construction.
+
