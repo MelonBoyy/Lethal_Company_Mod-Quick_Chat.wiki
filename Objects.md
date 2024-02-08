@@ -47,4 +47,10 @@
 ### `void AddRadialButton(RadialButton button)` <br>
 **Description:** Adds a RadialButton at the end of the `radialButtons` list. <br>
 **Parameters:**
-* `button` - The RadialButton to add.
+* `RadialButton button` - The RadialButton to add.
+
+### `void InsertRadialButton(RadialButton button, int i)` <br>
+**Description:** Inserts a RadialButton at the specified index of the `radialButtons` list. <br>
+**Parameters:**
+* `RadialButton button` - The RadialButton to insert.
+* `int i` - The index to insert the RadialButton at.
