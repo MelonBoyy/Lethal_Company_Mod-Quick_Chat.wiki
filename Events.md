@@ -85,3 +85,13 @@ Runs when the Recent Text is updated. <br>
 
 Parameters:
 * text - The text that the Chat Preview is updated with.
+
+# RadialButton (Object)
+
+## On RadialButton Pre & Post Clicked
+
+Runs _**before**_ the RadialButton is clicked. <br>
+`PreRadialButtonClicked`
+
+Runs _**after**_ the RadialButton is clicked. <br>
+`PostRadialButtonClicked`
